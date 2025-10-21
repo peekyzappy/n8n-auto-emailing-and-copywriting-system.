@@ -1,0 +1,915 @@
+{
+  "name": "zappy.p33ky@gmail.com auto emails",
+  "nodes": [
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "1t18PEHM4OXe_23gT0LosyYVwUonzZh5O-Dk_70KQwOU",
+          "mode": "list",
+          "cachedResultName": "Multi line icebreaker generator ",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1t18PEHM4OXe_23gT0LosyYVwUonzZh5O-Dk_70KQwOU/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 2142117364,
+          "mode": "list",
+          "cachedResultName": "zappy.p33ky email sent",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1t18PEHM4OXe_23gT0LosyYVwUonzZh5O-Dk_70KQwOU/edit#gid=2142117364"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Email_Sent": "SENT",
+            "date_sent": "={{ $now.toISODate() }}",
+            "multiline_icebreaker": "={{ $('Email Crafter').item.json.text }}",
+            "location": "={{ $('Get Lead1').item.json.country }}{{ $('Get Lead1').item.json.state }}{{ $('Get Lead1').item.json.city }}",
+            "headline": "={{ $('Get Lead1').item.json.position }}",
+            "website_url": "={{ $('Get Lead1').item.json.orgWebsite }}",
+            "email": "={{ $('Get Lead1').item.json.email }}",
+            "last_name": "={{ $('Get Lead1').item.json[\"LAST NAME\"] }}",
+            "first_name": "={{ $('Get Lead1').item.json.firstName }}",
+            "id": "="
+          },
+          "matchingColumns": [
+            "website_url"
+          ],
+          "schema": [
+            {
+              "id": "first_name",
+              "displayName": "first_name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "last_name",
+              "displayName": "last_name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "email",
+              "displayName": "email",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "website_url",
+              "displayName": "website_url",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "headline",
+              "displayName": "headline",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "location",
+              "displayName": "location",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "date_sent",
+              "displayName": "date_sent",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "multiline_icebreaker",
+              "displayName": "multiline_icebreaker",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "id",
+              "displayName": "id",
+              "required": false,
+              "defaultMatch": true,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "Email_Sent",
+              "displayName": "Email_Sent",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "follow up 1",
+              "displayName": "follow up 1",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "follow up 2 ",
+              "displayName": "follow up 2 ",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "follow up 3",
+              "displayName": "follow up 3",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Gmail ID",
+              "displayName": "Gmail ID",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -1904,
+        -320
+      ],
+      "id": "a34c25f9-063f-4ab2-9416-62f970c6237d",
+      "name": "Append row in sheet",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "gnjmvTNdiutYwRSO",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "fromEmail": "\"Aidan Maaske\" <zappy.p33ky@gmail.com>",
+        "toEmail": "={{ $('Get Lead1').item.json.email }}",
+        "subject": "=You're missing out!",
+        "emailFormat": "text",
+        "text": "={{ $('Email Crafter').item.json.text }}",
+        "options": {
+          "appendAttribution": false,
+          "attachments": ""
+        }
+      },
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        -2448,
+        -320
+      ],
+      "id": "c6d6d94d-76e0-41b6-8f98-a35a29e30526",
+      "name": "Sender 2",
+      "webhookId": "98ecb265-4631-4137-b080-7688eeccba42",
+      "credentials": {
+        "smtp": {
+          "id": "om142Cif8wUxMMkX",
+          "name": "zappy.p33ky@gmail.com"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "triggerAtHour": 10,
+              "triggerAtMinute": 30
+            }
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        -4736,
+        -64
+      ],
+      "id": "bb753de7-9a25-4920-8aaa-174e772f7652",
+      "name": "Schedule Trigger1"
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=Write a concise, professional cold email to {{ $('Get Lead1').item.json.firstName }}, who owns or manages a Real estate business in {{ $('Get Lead1').item.json.state }}, {{ $('Get Lead1').item.json.country }}, ({{ $('Get Lead1').item.json.orgWebsite }}).\n\nBegin the email with a friendly greeting using the recipient’s first name (e.g., “Hi {{ $('Get Lead1').item.json.firstName }},”).\n\nIn the first paragraph, show you understand what their business does by referencing the summary below.\n\nIn the second paragraph, introduce yourself as Aidan, a Senior Software Engineer with over 4 years of experience. Briefly mention that you have worked with businesses in their domain, providing solutions such as:\n- AI assitants\n- AI chatbots for websites, whatsapp etc\n- Automated Lead Generation\n- Social Media Content creation\n- Email marketing Campaigns\n\nIn the third paragraph, based on the business summary and category, list three of the most relevant services you can offer from the list above (in bullet points). Then, clearly offer the one free service that would be most valuable for their business, tailored to their needs and your expertise.\n\nIn the last paragraph, always include this: Would you be open to a quick 10–15 min call with me and my team this week to see how SynovaLabs could make a difference for {{ $('Get Lead1').item.json[\"comapny name\"] }}.\n\nEnd with a friendly closing and sign off as Aidan and underneath SynovaLabs. Do not use any placeholders or brackets in the signature.\n\nKeep the email under 120 words, do not include any links, attachments, or subject line, and use a friendly, professional tone. Return only the email body as plain text, formatted for Gmail (use blank lines between paragraphs, keep line breaks and spacing clean and readable). If there is not enough information to personalize the offer, return an empty string.\n\nHere is an example of the the email should be formatted, make sure you include spaces between each paragraph ready for me to send straight to the lead: \n\nHi Ilaria, I hope this message finds you well.\n\nI admire ManpowerGroup's commitment to providing sustainable job opportunities and your focus on adapting to changing workforce needs through innovative talent solutions.\n\nI’m Aidan, a Senior Software Engineer from SynovaLabs with over 4 years of experience in delivering technology solutions for businesses like yours. Our expertise includes creating AI assistants, AI chatbots, and automated lead generation tools, specifically tailored to enhance client engagement and streamline operations.\n\nClients using our services see instant responses, seamless lead capture, and support running 24/7. It’s a simple way to make sure Manpowergroup never misses an opportunity.\n\nWould you be open to a quick 10–15 min call with me and my team this week to see how SynovaLabs could make a difference for ManpowerGroup?\n\nBest regards,  \nAidan\nSynovaLabs Team\n\nBelow is the business website summary for reference:\n{{ $json.text }} (If it is an empty string, then that means we didn't find anything from this website)",
+        "hasOutputParser": true,
+        "messages": {
+          "messageValues": [
+            {
+              "message": "(Here is an example of the the email should be formatted, make sure you include spaces between each paragraph ready for me to send straight to the lead)   \n\nHi Ilaria, I hope this message finds you well.\n\nI admire ManpowerGroup's commitment to providing sustainable job opportunities and your focus on adapting to changing workforce needs through innovative talent solutions. \n\nI’m Aidan, a Senior Software Engineer from SynovaLabs with over 4 years of experience in delivering technology solutions for businesses like yours. Our expertise includes creating AI assistants, AI chatbots, and automated lead generation tools, specifically tailored to enhance client engagement and streamline operations.\n\nClients using our services see instant responses, seamless lead capture, and support running 24/7. It’s a simple way to make sure Manpowergroup never misses an opportunity.\n\nWould you be open to a quick 10–15 min call with me and my team this week to see how SynovaLabs could make a difference for ManpowerGroup?  \n\nBest regards, \nAidan\nSynovaLabs Team"
+            }
+          ]
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.chainLlm",
+      "typeVersion": 1.6,
+      "position": [
+        -2464,
+        240
+      ],
+      "id": "c04b7c9a-6d8e-40b9-8cc4-e54ee2a35f63",
+      "name": "Email Crafter1"
+    },
+    {
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "mode": "list",
+          "value": "gpt-4o-mini"
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatOpenAi",
+      "typeVersion": 1.2,
+      "position": [
+        -2416,
+        512
+      ],
+      "id": "af002f48-99dc-4eba-8fe0-175f620e0a61",
+      "name": "OpenAI Chat Model2",
+      "credentials": {
+        "openAiApi": {
+          "id": "E2hRIJutsDbEV99O",
+          "name": "OpenAi account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "documentId": {
+          "__rl": true,
+          "value": "1t18PEHM4OXe_23gT0LosyYVwUonzZh5O-Dk_70KQwOU",
+          "mode": "list",
+          "cachedResultName": "Multi line icebreaker generator ",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1t18PEHM4OXe_23gT0LosyYVwUonzZh5O-Dk_70KQwOU/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 1715740003,
+          "mode": "list",
+          "cachedResultName": "LEADS using apify (kinda shit)",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1t18PEHM4OXe_23gT0LosyYVwUonzZh5O-Dk_70KQwOU/edit#gid=1715740003"
+        },
+        "filtersUI": {
+          "values": [
+            {
+              "lookupColumn": "email sent?"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [
+        -4512,
+        -64
+      ],
+      "id": "b2d04ce8-b021-4587-aecd-4e12c8146b8c",
+      "name": "Get Lead1",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "gnjmvTNdiutYwRSO",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "url": "={{ $json.orgWebsite }}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        -4064,
+        -64
+      ],
+      "id": "a25b2d70-2617-412e-bd2f-a37cf6478143",
+      "name": "HTTP Request1",
+      "alwaysOutputData": false,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "html": "={{ $json.error.message }}{{ $json.data }}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.markdown",
+      "typeVersion": 1,
+      "position": [
+        -3840,
+        -64
+      ],
+      "id": "01a4b538-dca8-447b-99da-c14de54f4f9a",
+      "name": "Markdown1"
+    },
+    {
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "mode": "list",
+          "value": "gpt-4o-mini"
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatOpenAi",
+      "typeVersion": 1.2,
+      "position": [
+        -2784,
+        480
+      ],
+      "id": "9c371df2-aed0-4e41-b1e4-a33e64cf1407",
+      "name": "OpenAI Chat Model3",
+      "credentials": {
+        "openAiApi": {
+          "id": "E2hRIJutsDbEV99O",
+          "name": "OpenAi account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=This is the website for {{ $('Get Lead1').item.json[\"comapny name\"] }}, which I scraped and converted to markdown from {{ $('Get Lead1').item.json.orgWebsite }}. Please summarize the content below into plain text so that a customer can understand everything important about this business. \n\nIf there is no relevant information to summarize, or if there is an error, return an empty string (\"\").\n\nBelow is the markdown of the website:\n\"{{ $json.data }}\"",
+        "hasOutputParser": true
+      },
+      "type": "@n8n/n8n-nodes-langchain.chainLlm",
+      "typeVersion": 1.6,
+      "position": [
+        -2816,
+        240
+      ],
+      "id": "b20d6056-b10a-4e0f-89cf-b4af760890ee",
+      "name": "Website Summarizer1"
+    },
+    {
+      "parameters": {
+        "maxItems": 30
+      },
+      "type": "n8n-nodes-base.limit",
+      "typeVersion": 1,
+      "position": [
+        -4288,
+        -64
+      ],
+      "id": "c57c8621-b5a9-43bd-9272-b54e95acb1d8",
+      "name": "Limit1"
+    },
+    {
+      "parameters": {
+        "amount": 2,
+        "unit": "minutes"
+      },
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        -1504,
+        -320
+      ],
+      "id": "bae39558-0fd9-4e7e-8de2-2b80c1962c54",
+      "name": "Wait1",
+      "webhookId": "7c62dc55-054f-4bfe-ad6a-cb6471bb90ac"
+    },
+    {
+      "parameters": {
+        "options": {
+          "reset": false
+        }
+      },
+      "type": "n8n-nodes-base.splitInBatches",
+      "typeVersion": 3,
+      "position": [
+        -2736,
+        -336
+      ],
+      "id": "47147445-11c9-4e9d-94d8-df27bc9adac9",
+      "name": "Loop Over Items"
+    },
+    {
+      "parameters": {
+        "operation": "update",
+        "documentId": {
+          "__rl": true,
+          "value": "1t18PEHM4OXe_23gT0LosyYVwUonzZh5O-Dk_70KQwOU",
+          "mode": "list",
+          "cachedResultName": "Multi line icebreaker generator ",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1t18PEHM4OXe_23gT0LosyYVwUonzZh5O-Dk_70KQwOU/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 1715740003,
+          "mode": "list",
+          "cachedResultName": "LEADS using apify (kinda shit)",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1t18PEHM4OXe_23gT0LosyYVwUonzZh5O-Dk_70KQwOU/edit#gid=1715740003"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "email": "={{ $('Get Lead1').item.json.email }}",
+            "email sent?": "SENT"
+          },
+          "matchingColumns": [
+            "email"
+          ],
+          "schema": [
+            {
+              "id": "firstName",
+              "displayName": "firstName",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "LAST NAME",
+              "displayName": "LAST NAME",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "position",
+              "displayName": "position",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "linkedinUrl",
+              "displayName": "linkedinUrl",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "state",
+              "displayName": "state",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "orgWebsite",
+              "displayName": "orgWebsite",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "phone",
+              "displayName": "phone",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "country",
+              "displayName": "country",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "email",
+              "displayName": "email",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "city",
+              "displayName": "city",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "comapny name",
+              "displayName": "comapny name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "email sent?",
+              "displayName": "email sent?",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "row_number",
+              "displayName": "row_number",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "number",
+              "canBeUsedToMatch": true,
+              "readOnly": true,
+              "removed": true
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -2192,
+        -320
+      ],
+      "id": "16204030-d863-4e61-909a-e32aad86dc1f",
+      "name": "Update row in sheet1",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "gnjmvTNdiutYwRSO",
+          "name": "Google Sheets account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=The email must be concise, mobile-friendly, and readable in 5–7 seconds.\n\nDo not exceed 135 words.\n\nNEVER say “I hope this email finds you well.”\n\nGet straight to the point.\n\nThe first sentence must begin with: Money loves speed. Wealth loves time. Poverty loves indecision.\n\nAnd then start the next line with something like: “Hi {company name}, I came across your website and noticed you [insert insight from website data about what they sell or do using this markdown of their website {{ $('Markdown1').item.json.data }} and the info of their website I have gathered {{ $json.text }}].” Remove The word \"The\" In front of the company name if applicable.\n\nAfter that first sentence, begin a new paragraph with: “Just curious, are you using any AI agents or automations in your business to alleviate repetitive tasks?”\n\nThen mention a case study: “We recently helped another company streamline various internal operations, save 324 hours in 7 days, and execute 11,000 automated tasks—equivalent to 8 full-time employees.”\n\nEnd with a simple CTA: “Would you be interested in learning how this works or a quick 10-15 min call with me and my team this week to see how SynovaLabs could make a difference for {Company name}?” \n\nAnd then sign the email off with:\n\"Looking forward to meeting you,\n\nAidan\nSynovaLabs Team\"\n\nMake sure the text is in this exact format set up.\n\nDo not include any unnecessary characters including: —",
+        "hasOutputParser": true,
+        "messages": {
+          "messageValues": [
+            {
+              "message": "(Here is an example of the the email should be formatted, make sure you include spaces between each paragraph ready for me to send straight to the lead)   \n\nMoney loves speed. Wealth loves time. Poverty loves indecision.\n\nHi Ilaria,\n\nI admire ManpowerGroup's commitment to providing sustainable job opportunities and your focus on adapting to changing workforce needs through innovative talent solutions. \n\nI’m Aidan, a Senior Software Engineer from SynovaLabs with over 4 years of experience in delivering technology solutions for businesses like yours. Our expertise includes creating AI assistants, AI chatbots, and automated lead generation tools, specifically tailored to enhance client engagement and streamline operations.\n\nClients using our services see instant responses, seamless lead capture, and support running 24/7. It’s a simple way to make sure Manpowergroup never misses an opportunity.\n\nWould you be open to a quick 10–15 min call with me and my team this week to see how SynovaLabs could make a difference for ManpowerGroup?  \n\nLooking forward to meeting you,\n\nAidan\nSynovaLabs Team"
+            }
+          ]
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.chainLlm",
+      "typeVersion": 1.6,
+      "position": [
+        -3280,
+        -64
+      ],
+      "id": "1a140652-3012-42de-b9fa-032bf699eab5",
+      "name": "Email Crafter"
+    },
+    {
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "mode": "list",
+          "value": "gpt-4o-mini"
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatOpenAi",
+      "typeVersion": 1.2,
+      "position": [
+        -3200,
+        160
+      ],
+      "id": "cac01eee-ad8b-42f8-b0d8-baa8e7e07d77",
+      "name": "OpenAI Chat Model",
+      "credentials": {
+        "openAiApi": {
+          "id": "E2hRIJutsDbEV99O",
+          "name": "OpenAi account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "mode": "list",
+          "value": "gpt-4o-mini"
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatOpenAi",
+      "typeVersion": 1.2,
+      "position": [
+        -3552,
+        160
+      ],
+      "id": "667d1ee7-15cb-45f5-b57e-a6dda70b266e",
+      "name": "OpenAI Chat Model4",
+      "credentials": {
+        "openAiApi": {
+          "id": "E2hRIJutsDbEV99O",
+          "name": "OpenAi account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=This is the website for {{ $('Get Lead1').item.json[\"comapny name\"] }}, which I scraped and converted to markdown from {{ $('Get Lead1').item.json.orgWebsite }}. Please summarize the content below into plain text so that a customer can understand everything important about this business. \n\nIf there is no relevant information to summarize, or if there is an error, return an empty string (\"\").\n\nBelow is the markdown of the website:\n\"{{ $json.data }}\"",
+        "hasOutputParser": true
+      },
+      "type": "@n8n/n8n-nodes-langchain.chainLlm",
+      "typeVersion": 1.6,
+      "position": [
+        -3632,
+        -64
+      ],
+      "id": "42f62587-6032-4509-b9fe-6ecb47fb7475",
+      "name": "Website Summarizer"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Append row in sheet": {
+      "main": [
+        [
+          {
+            "node": "Wait1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Sender 2": {
+      "main": [
+        [
+          {
+            "node": "Update row in sheet1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Schedule Trigger1": {
+      "main": [
+        [
+          {
+            "node": "Get Lead1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Email Crafter1": {
+      "main": [
+        []
+      ]
+    },
+    "OpenAI Chat Model2": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Email Crafter1",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get Lead1": {
+      "main": [
+        [
+          {
+            "node": "Limit1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "HTTP Request1": {
+      "main": [
+        [
+          {
+            "node": "Markdown1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Markdown1": {
+      "main": [
+        [
+          {
+            "node": "Website Summarizer",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "OpenAI Chat Model3": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Website Summarizer1",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Website Summarizer1": {
+      "main": [
+        [
+          {
+            "node": "Email Crafter1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Limit1": {
+      "main": [
+        [
+          {
+            "node": "HTTP Request1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Wait1": {
+      "main": [
+        [
+          {
+            "node": "Loop Over Items",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Loop Over Items": {
+      "main": [
+        [],
+        [
+          {
+            "node": "Sender 2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Update row in sheet1": {
+      "main": [
+        [
+          {
+            "node": "Append row in sheet",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "OpenAI Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Email Crafter",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "OpenAI Chat Model4": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Website Summarizer",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Website Summarizer": {
+      "main": [
+        [
+          {
+            "node": "Email Crafter",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Email Crafter": {
+      "main": [
+        [
+          {
+            "node": "Loop Over Items",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "versionId": "65b4dd85-d111-46a6-ab9e-78b6518aba0a",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "62dfea7dfd4b1a6f788bf3a77048024a12e58ee9d5570339abed1a3a5168e037"
+  },
+  "id": "fedv2WiMN324g1VN",
+  "tags": [
+    {
+      "createdAt": "2025-08-14T13:37:22.934Z",
+      "updatedAt": "2025-08-14T13:37:22.934Z",
+      "id": "RuhY8VYkD4qmVBqr",
+      "name": "COLD EMAILS"
+    }
+  ]
+}
